@@ -1,0 +1,49 @@
+{
+ "plataforma": {
+  "nome": "França Maps",
+  "slogan": "Sua saúde, mais perto de você.",
+  "empresa": "Corretora e Assessoria França"
+ },
+ "contato": {
+  "whatsapp": "",
+  "mensagem_padrao": "Olá! Vim pelo França Maps e gostaria de uma cotação de plano de saúde."
+ },
+ "mapa": {
+  "estilo": "https://tiles.openfreemap.org/styles/positron",
+  "estilo_alternativo": "https://tiles.openfreemap.org/styles/liberty",
+  "atribuicao": "© OpenFreeMap © OpenMapTiles © colaboradores do OpenStreetMap",
+  "centro_inicial": [
+   -51.9,
+   -14.2
+  ],
+  "zoom_inicial": 3.8,
+  "limites_brasil": [
+   [
+    -74.5,
+    -34.5
+   ],
+   [
+    -28.5,
+    6.0
+   ]
+  ],
+  "cluster_raio": 54,
+  "cluster_zoom_max": 15
+ },
+ "geocodificacao": {
+  "provedor": "nominatim",
+  "url": "https://nominatim.openstreetmap.org/search",
+  "cep_url": "https://viacep.com.br/ws/{cep}/json/",
+  "pais": "br",
+  "email_contato": ""
+ },
+ "cotador": {
+  "habilitado": false,
+  "modo": "link",
+  "url": "",
+  "origem_permitida": "*"
+ },
+ "admin": {
+  "senha_sha256": ""
+ }
+}

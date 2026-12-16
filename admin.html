@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>França Maps · Painel administrativo</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+<div class="gate" id="gate" hidden>
+  <form class="gate-card" id="gateForm">
+    <img src="assets/img/logo-mark.svg" width="56" height="56" alt="">
+    <h1>Painel França Maps</h1>
+    <p>Acesso restrito à equipe da Corretora e Assessoria França.</p>
+    <input type="password" id="gateSenha" placeholder="Senha de acesso" autocomplete="current-password" aria-label="Senha de acesso">
+    <button class="btn primary" type="submit">Entrar</button>
+    <small id="gateErro" class="erro" hidden>Senha incorreta.</small>
+  </form>
+</div>
+
+<header class="top">
+  <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" width="36" height="36" alt=""><span><b>França <i>Maps</i></b><small>Painel administrativo</small></span></a>
+  <nav class="nav" id="nav">
+    <button data-sec="geral" aria-current="page">Visão geral</button>
+    <button data-sec="importar">Importar</button>
+    <button data-sec="dados">Dados</button>
+    <button data-sec="geocod">Geocodificação</button>
+    <button data-sec="publicar">Publicar</button>
+    <button data-sec="config">Configuração</button>
+  </nav>
+  <a class="btn ghost sm" href="index.html" target="_blank" rel="noopener">Abrir plataforma</a>
+</header>
+
+<main class="wrap">
+  <!-- VISÃO GERAL -->
+  <section class="sec" id="sec-geral">
+    <div class="hero">
+      <div>
+        <h1 id="geralTitulo">Base de dados</h1>
+        <p id="geralSub" class="muted"></p>
+      </div>
+      <div class="hero-acoes"><button class="btn primary" data-ir="importar">Importar dados</button></div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="cols">
+      <div class="card"><h2>Validação</h2><div id="validacao"></div></div>
+      <div class="card"><h2>Como os dados se relacionam</h2>
+        <ol class="passos">
+          <li><b>Operadoras</b> recebem um <code>id</code> único (ex.: <code>op_unimed_goiania</code>).</li>
+          <li><b>Produtos</b> apontam para a operadora por <code>operadora_id</code>.</li>
+          <li><b>Estabelecimentos</b> têm <code>id</code>, categoria, endereço, cidade (código IBGE) e coordenadas.</li>
+          <li><b>Coberturas</b> ligam cada <code>produto_id</code> a cada <code>estabelecimento_id</code>, com os tipos cobertos.</li>
+        </ol>
+        <p class="muted small">Modelos de planilha estão na seção Importar. A documentação completa está em <code>docs/DADOS.md</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPORTAR -->
+  <section class="sec" id="sec-importar" hidden>
+    <div class="hero"><div><h1>Importar CSV ou JSON</h1><p class="muted">Os dados entram primeiro no rascunho. Nada muda na plataforma até você publicar.</p></div></div>
+    <div class="cols">
+      <div class="card">
+        <h2>1. O que você vai importar?</h2>
+        <div class="seg" id="impEntidade">
+          <label><input type="radio" name="ent" value="pacote" checked><span>Pacote completo<small>JSON com todas as entidades</small></span></label>
+          <label><input type="radio" name="ent" value="operadoras"><span>Operadoras</span></label>
+          <label><input type="radio" name="ent" value="produtos"><span>Produtos</span></label>
+          <label><input type="radio" name="ent" value="estabelecimentos"><span>Estabelecimentos</span></label>
+          <label><input type="radio" name="ent" value="coberturas"><span>Coberturas</span></label>
+          <label><input type="radio" name="ent" value="cidades"><span>Cidades</span></label>
+        </div>
+        <h2 style="margin-top:22px">2. Como aplicar?</h2>
+        <div class="seg col" id="impModo">
+          <label><input type="radio" name="modo" value="mesclar" checked><span>Mesclar<small>Atualiza registros com o mesmo id e acrescenta os novos</small></span></label>
+          <label><input type="radio" name="modo" value="substituir"><span>Substituir<small>Apaga a entidade inteira e usa só o arquivo</small></span></label>
+          <label id="modoPorProduto" hidden><input type="radio" name="modo" value="por_produto"><span>Substituir a rede dos produtos do arquivo<small>Remove as coberturas antigas apenas dos produtos presentes no arquivo</small></span></label>
+        </div>
+        <div class="modelos"><b>Modelos de planilha</b>
+          <a href="modelos/operadoras.csv" download>operadoras.csv</a><a href="modelos/produtos.csv" download>produtos.csv</a><a href="modelos/estabelecimentos.csv" download>estabelecimentos.csv</a><a href="modelos/coberturas.csv" download>coberturas.csv</a><a href="modelos/cidades.csv" download>cidades.csv</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>3. Envie o arquivo</h2>
+        <label class="drop" id="drop">
+          <input type="file" id="arquivo" accept=".csv,.json,.txt,text/csv,application/json">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 31V9m0 0-8 8m8-8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 29v8a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3v-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          <b>Arraste o arquivo aqui</b><span class="muted">ou clique para escolher · CSV (separado por ; ou ,) ou JSON</span>
+        </label>
+        <div id="previa"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DADOS -->
+  <section class="sec" id="sec-dados" hidden>
+    <div class="hero"><div><h1>Dados do rascunho</h1><p class="muted">Consulte, pesquise e remova registros antes de publicar.</p></div></div>
+    <div class="card">
+      <div class="tabbar" id="dadosTabs">
+        <button data-ent="operadoras" aria-pressed="true">Operadoras</button><button data-ent="produtos">Produtos</button><button data-ent="estabelecimentos">Estabelecimentos</button><button data-ent="coberturas">Coberturas</button><button data-ent="cidades">Cidades</button>
+      </div>
+      <div class="busca"><input type="search" id="dadosBusca" placeholder="Pesquisar por id, nome, cidade…" aria-label="Pesquisar"></div>
+      <div class="scroll" id="tabela"></div>
+    </div>
+  </section>
+
+  <!-- GEOCODIFICAÇÃO -->
+  <section class="sec" id="sec-geocod" hidden>
+    <div class="hero"><div><h1>Geocodificação de pendentes</h1><p class="muted">Busca coordenadas para registros visíveis que ainda não aparecem no mapa, a partir do endereço cadastrado. Nenhuma coordenada entra na base sem a sua aprovação.</p></div></div>
+    <div class="kpis" id="gcKpis"></div>
+    <div class="cols">
+      <div class="card">
+        <h2>1. Escolha os registros</h2>
+        <div class="g2">
+          <label class="fld">Estado<select id="gcUF"><option value="">Todos</option></select></label>
+          <label class="fld">Situação<select id="gcStatus"><option value="">Todas as pendências</option></select></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="gcSoEnd" checked> Somente registros com endereço</label>
+        <label class="chk"><input type="checkbox" id="gcPular" checked> Pular registros já revisados</label>
+        <p class="muted small" id="gcFila"></p>
+      </div>
+      <div class="card">
+        <h2>2. Buscar coordenadas</h2>
+        <p class="muted small">Usa o serviço Nominatim (OpenStreetMap) configurado em <code>data/config.json</code>, respeitando o limite de uma consulta por segundo. Mantenha esta aba aberta durante a busca.</p>
+        <div class="row"><button class="btn primary" id="gcIniciar">Iniciar busca</button><button class="btn ghost" id="gcPausar" disabled>Pausar</button></div>
+        <div class="gc-prog"><i id="gcBarra"></i></div>
+        <p class="small" id="gcStatusTxt">Pronto para começar.</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <div class="gc-head"><h2 style="margin:0">3. Revise e aprove</h2>
+        <div class="row" style="margin:0"><button class="btn dark sm" id="gcAprovarAlta" disabled>Aprovar todos de confiança alta</button><button class="btn ghost sm" id="gcLog">Baixar relatório CSV</button></div></div>
+      <p class="muted small">Confiança alta: o resultado tem número de porta, fica no mesmo município e UF e a menos de 15 km do centro de referência. Média: mesma cidade, sem número exato. Baixa: município divergente ou distante. Aprovar grava a coordenada como <code>geocodificada_revisada</code> no rascunho.</p>
+      <div class="scroll" id="gcTabela"></div>
+    </div>
+  </section>
+
+  <!-- PUBLICAR -->
+  <section class="sec" id="sec-publicar" hidden>
+    <div class="hero"><div><h1>Publicar</h1><p class="muted">Há duas formas de publicar. Use a primeira para conferir e a segunda para atualizar a plataforma para todos.</p></div></div>
+    <div id="pubAlerta"></div>
+    <div class="cols">
+      <div class="card">
+        <span class="etq">Pré-visualização</span>
+        <h2>Ativar rascunho neste navegador</h2>
+        <p class="muted">A plataforma passa a usar o rascunho somente neste navegador, com um aviso azul no topo. Ideal para conferir antes de publicar.</p>
+        <div class="row"><button class="btn dark" id="pubLocal">Ativar rascunho</button><button class="btn ghost" id="pubDescartar">Descartar rascunho</button></div>
+        <p class="muted small" id="pubLocalInfo"></p>
+      </div>
+      <div class="card">
+        <span class="etq laranja">Publicação oficial</span>
+        <h2>Baixar pacote de dados</h2>
+        <p class="muted">Gera a pasta <code>data/</code> completa, já dividida por estado, com o manifesto atualizado. Substitua a pasta <code>data/</code> no servidor e todos passam a ver a nova base.</p>
+        <label class="fld">Versão dos dados<input id="pubVersao" placeholder="Ex.: 2026.12.15"></label>
+        <div class="row"><button class="btn primary" id="pubZip">Baixar pacote .zip</button><button class="btn ghost" id="pubJson">Pacote único .json</button></div>
+        <div class="row small"><span class="muted">Exportar em CSV:</span><button class="lnk" data-csv="operadoras">operadoras</button><button class="lnk" data-csv="produtos">produtos</button><button class="lnk" data-csv="estabelecimentos">estabelecimentos</button><button class="lnk" data-csv="coberturas">coberturas</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIG -->
+  <section class="sec" id="sec-config" hidden>
+    <div class="hero"><div><h1>Configuração</h1><p class="muted">Gera um novo <code>data/config.json</code>. Ele também é incluído no pacote .zip.</p></div></div>
+    <form class="cols" id="cfgForm">
+      <div class="card">
+        <h2>Uso interno</h2>
+        <p class="muted small">O França Maps é uma ferramenta interna de vendedores e corretores. Não há botões de cotação nem de WhatsApp na plataforma. As opções de contato e do Cotador que existirem no <code>config.json</code> são mantidas como estão e não são usadas.</p>
+        <label class="fld">E-mail para o serviço de endereços (Nominatim)<input name="email" type="email" placeholder="ti@exemplo.com.br"></label>
+      </div>
+      <div class="card">
+        <h2>Mapa</h2>
+        <label class="fld">Estilo do mapa (URL MapLibre)<input name="estilo"></label>
+        <label class="fld">Estilo alternativo<input name="estilo_alternativo"></label>
+        <div class="g2"><label class="fld">Latitude inicial<input name="lat" inputmode="decimal"></label><label class="fld">Longitude inicial<input name="lng" inputmode="decimal"></label></div>
+        <div class="g2"><label class="fld">Zoom inicial<input name="zoom" inputmode="decimal"></label><label class="fld">Raio de agrupamento<input name="cluster_raio" inputmode="numeric"></label></div>
+        <h2 style="margin-top:20px">Senha do painel</h2>
+        <p class="muted small">Barreira simples para a interface. A proteção real deve ser feita no servidor (ex.: autenticação do hospedeiro para <code>admin.html</code>).</p>
+        <label class="fld">Nova senha<input type="password" id="novaSenha" autocomplete="new-password"></label>
+        <div class="row"><button class="btn dark" type="submit">Baixar config.json</button><button class="btn ghost" type="button" id="cfgSalvarRasc">Usar no rascunho</button></div>
+      </div>
+    </form>
+  </section>
+</main>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="assets/vendor/jszip.min.js"></script>
+<script src="assets/js/data-store.js"></script>
+<script src="assets/js/admin.js"></script>
+<script src="assets/js/admin-geocodificacao.js"></script>
+</body>
+</html>

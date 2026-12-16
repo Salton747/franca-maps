@@ -1,0 +1,4 @@
+validation 0 errors 528 warnings
+actual pins 13659
+catalogue 410 mapped 2 unmapped active 406 audit 13659 pins 13659
+OK: referências, índices, fotos, cotador, clínica e marcador confirmado

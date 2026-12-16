@@ -1,0 +1,44 @@
+# França Maps V9 — versão de uso interno
+Consolidação: 15/12/2026. Base de partida: França Maps V8 Final, recebido do Claude. Design, desempenho, cobertura, PDFs e painel administrativo mantidos. As 198.028 relações da V8 não foram alteradas.
+## Resultados
+- 14.349 unidades visíveis, 13.659 com ponto aceito; 27 UFs.
+- 284 coordenadas alteradas e admitidas; 6 endereços preenchidos.
+- 134 hospitais com foto, 11 novas imagens Wikimedia Commons, créditos e licença por arquivo.
+- 690 unidades sem marcador; 189 pontos cadastrais fora da malha municipal, mantidos no catálogo com alerta; 415 sem endereço. 1512 hospitais sem foto identificada.
+- A consulta Goiânia + Aparecida continua uma região comercial única, sem trocar o município real.
+## Fontes, critérios e limites
+1. [Geobr / IPEA — malha municipal IBGE 2025 simplificada](https://github.com/ipea/geobr_prep_data/releases/download/v2.0.0/municipalities_2025_simplified.parquet) comparada com cada posição. Malha simplificada é referência geográfica, não prova da entrada do imóvel. Para municípios sem malha, permanece a regra conservadora da V8.
+2. [Geobr — estabelecimentos de saúde CNES 202604](https://github.com/ipea/geobr_prep_data/releases/download/v2.0.0/healthfacilities_202604.parquet) com CNES, endereço e precisão geocodebr. Aceitamos cruzamento de identidade e município, localização por número, ou CNES documentado; número aproximado apenas com desvio cadastral pequeno e indicação expressa. Não utilizamos centro de CEP, rua ou município como endereço de unidade. Pontos mantidos ou ocultos conforme a malha. Campo coordenada_anterior_v9 guarda o dado anterior nos registros corrigidos.
+3. [OpenStreetMap](https://www.openstreetmap.org/copyright): consultas pontuais Nominatim, extrato Geofabrik e verificação por nome, CNES e endereço no mesmo município. Pontos podem representar o centro do imóvel.
+4. Verificações pontuais de sites oficiais (Hapvida, hospitais) e mapas corroborados. O CNES da Clínica Setor dos Funcionários informa 08h–18h de segunda a sexta; a página Hapvida informa coordenada e telefone. Confirmar agenda.
+5. Fotos Wikimedia Commons: autoria, licença e página de origem no registro; nenhuma foto genérica. Não presumir autorização para divulgação externa de imagens antigas de operadoras/hospitais.
+6. Cobertura por produto: os vínculos ANS são declarações cadastrais, não garantia contratual ou operacional. As clínicas não hospitalares frequentemente têm vínculo com operadora sem identificação de plano.
+## Integração Cotador França
+O arquivo data/catalogo-comercial.json importa os 410 itens do catálogo fornecido. Apenas 2 itens ativos têm registro ANS que corresponde inequivocamente à base; 406 ativos não têm código, e 2 estão inativos. Nenhuma cobertura foi inventada.
+Links suportados:
+- ?uf=GO&cidade=5208707
+- ?uf=SP&cidade=São%20José%20dos%20Campos&ans=503967253
+- ?sku=HAP-DIR-SUPE-PME-872DA-SP-SAOB0B
+- ?sku=HAP-DIR-SUPE-PME-75F1A-SP-AME230
+Se o SKU ou código está pendente, o sistema avisa que a lista da cidade não é rede desse plano. O catálogo aparece ao digitar nome comercial no filtro. Para o Cotador chamar o mapa, só precisa adicionar um link com o SKU ou registro ANS no código do Cotador (a integração do outro lado não foi implantada nesta entrega).
+## Uso
+Publique a pasta franca-maps integralmente em hospedagem estática, com HTTPS, gzip/Brotli para JSON, e autenticação de acesso da hospedagem, especialmente admin.html. Não abra index.html por file://; use um servidor HTTP. Não publique os arquivos internos em área pública sem aprovação da França.
+Para consultar unidades sem ponto, use a ficha ou a pesquisa de endereço. O painel conserva geocodificação com revisão humana. O catálogo e as filas de pendência ficam em docs/.
+
+### Testes de entrega
+Verificação estrutural: zero erros; 528 avisos de dados incompletos, preservados para revisão. Chrome desktop e mobile: ficha por link direto, PDF da unidade, seleção por SKU identificado, aviso por SKU não identificado e região Goiânia/Aparecida. Nenhuma exceção JavaScript observada. O mapa de ruas externo foi substituído por um fundo de teste somente no navegador de testes devido à indisponibilidade do serviço neste ambiente; a configuração original MapLibre/OpenFreeMap permanece na entrega.
+
+## Revisão Claude (16/12/2026) — versão de dados 9.0.1
+A base da V9 foi mantida, com uma exceção. Seis registros que a V8 marcou como **ambíguos** receberam uma filial escolhida automaticamente. Eles voltaram ao estado da V8, sem ponto no mapa, e esperam a escolha da filial no painel:
+- LABORATORIO VILA RICA (Ipatinga): 6 filiais candidatas.
+- DLC DIAGNOSTICOS (Rio de Janeiro): 2 filiais.
+- LABORMED LABORATORIOS MEDICOS (Nova Iguaçu): 5 filiais.
+- SABIN MEDICINA DIAGNOSTICA (Florianópolis): 4 filiais. A V9 tinha atribuído um CNES (2691434) que não estava entre as candidatas.
+- TECNOLAB (Bauru): 3 filiais.
+- CLINICA PRISMA (São Paulo): bairro do guia diverge do cadastro.
+
+Os registros receberam verificacao_geografica = "sem_ponto_ambiguo" e o campo nota_revisao_v9. Índices regenerados com tools/gerar-indice.js. As 198.028 relações de cobertura continuam idênticas.
+
+Observação: o SKU HAP-DIR-SUPE-PME-75F1A-SP-AME230, citado como exemplo de pendente, tem registro ANS 508598265 no catálogo e filtra o plano normalmente. Um exemplo de SKU pendente real é HAP-DIR-ADVA-PME-D37D9-SP-CAM2A3 (Campinas), que mostra o aviso.
+
+Testes: computador 1440×900 e celular 390×844 (Goiânia + Aparecida com 104 unidades, ficha, PDFs, filtro de plano); links por SKU identificado e pendente, SKU inexistente, ANS, ANS inexistente, cidade por nome, ficha por link e ficha fora da malha; painel de geocodificação (696 pendentes). Nenhum erro de JavaScript. Os tempos de filtro e ficha são os mesmos da V8.

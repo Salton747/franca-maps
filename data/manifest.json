@@ -1,0 +1,240 @@
+{
+ "versao_dados": "9.0.1-documental",
+ "atualizado_em": "2026-12-15",
+ "fonte": "França Maps V7 + CNES, serviços CNES, Book Hapvida e vínculos hospitalares por registro de produto da ANS (UFs auditadas) + geobr/IPEA (CNES 202604), malha IBGE 2025, Wikimedia Commons, OSM e catálogo Cotador França.",
+ "arquivos": {
+  "categorias": "categorias.json",
+  "localidades": "localidades.json",
+  "operadoras": "operadoras.json",
+  "produtos": "produtos.json",
+  "estabelecimentos": [
+   {
+    "uf": "AC",
+    "url": "uf/AC/estabelecimentos.json"
+   },
+   {
+    "uf": "AL",
+    "url": "uf/AL/estabelecimentos.json"
+   },
+   {
+    "uf": "AM",
+    "url": "uf/AM/estabelecimentos.json"
+   },
+   {
+    "uf": "AP",
+    "url": "uf/AP/estabelecimentos.json"
+   },
+   {
+    "uf": "BA",
+    "url": "uf/BA/estabelecimentos.json"
+   },
+   {
+    "uf": "CE",
+    "url": "uf/CE/estabelecimentos.json"
+   },
+   {
+    "uf": "DF",
+    "url": "uf/DF/estabelecimentos.json"
+   },
+   {
+    "uf": "ES",
+    "url": "uf/ES/estabelecimentos.json"
+   },
+   {
+    "uf": "GO",
+    "url": "uf/GO/estabelecimentos.json"
+   },
+   {
+    "uf": "MA",
+    "url": "uf/MA/estabelecimentos.json"
+   },
+   {
+    "uf": "MG",
+    "url": "uf/MG/estabelecimentos.json"
+   },
+   {
+    "uf": "MS",
+    "url": "uf/MS/estabelecimentos.json"
+   },
+   {
+    "uf": "MT",
+    "url": "uf/MT/estabelecimentos.json"
+   },
+   {
+    "uf": "PA",
+    "url": "uf/PA/estabelecimentos.json"
+   },
+   {
+    "uf": "PB",
+    "url": "uf/PB/estabelecimentos.json"
+   },
+   {
+    "uf": "PE",
+    "url": "uf/PE/estabelecimentos.json"
+   },
+   {
+    "uf": "PI",
+    "url": "uf/PI/estabelecimentos.json"
+   },
+   {
+    "uf": "PR",
+    "url": "uf/PR/estabelecimentos.json"
+   },
+   {
+    "uf": "RJ",
+    "url": "uf/RJ/estabelecimentos.json"
+   },
+   {
+    "uf": "RN",
+    "url": "uf/RN/estabelecimentos.json"
+   },
+   {
+    "uf": "RO",
+    "url": "uf/RO/estabelecimentos.json"
+   },
+   {
+    "uf": "RR",
+    "url": "uf/RR/estabelecimentos.json"
+   },
+   {
+    "uf": "RS",
+    "url": "uf/RS/estabelecimentos.json"
+   },
+   {
+    "uf": "SC",
+    "url": "uf/SC/estabelecimentos.json"
+   },
+   {
+    "uf": "SE",
+    "url": "uf/SE/estabelecimentos.json"
+   },
+   {
+    "uf": "SP",
+    "url": "uf/SP/estabelecimentos.json"
+   },
+   {
+    "uf": "TO",
+    "url": "uf/TO/estabelecimentos.json"
+   }
+  ],
+  "coberturas": [
+   {
+    "uf": "AC",
+    "url": "uf/AC/coberturas.json"
+   },
+   {
+    "uf": "AL",
+    "url": "uf/AL/coberturas.json"
+   },
+   {
+    "uf": "AM",
+    "url": "uf/AM/coberturas.json"
+   },
+   {
+    "uf": "AP",
+    "url": "uf/AP/coberturas.json"
+   },
+   {
+    "uf": "BA",
+    "url": "uf/BA/coberturas.json"
+   },
+   {
+    "uf": "CE",
+    "url": "uf/CE/coberturas.json"
+   },
+   {
+    "uf": "DF",
+    "url": "uf/DF/coberturas.json"
+   },
+   {
+    "uf": "ES",
+    "url": "uf/ES/coberturas.json"
+   },
+   {
+    "uf": "GO",
+    "url": "uf/GO/coberturas.json"
+   },
+   {
+    "uf": "MA",
+    "url": "uf/MA/coberturas.json"
+   },
+   {
+    "uf": "MG",
+    "url": "uf/MG/coberturas.json"
+   },
+   {
+    "uf": "MS",
+    "url": "uf/MS/coberturas.json"
+   },
+   {
+    "uf": "MT",
+    "url": "uf/MT/coberturas.json"
+   },
+   {
+    "uf": "PA",
+    "url": "uf/PA/coberturas.json"
+   },
+   {
+    "uf": "PB",
+    "url": "uf/PB/coberturas.json"
+   },
+   {
+    "uf": "PE",
+    "url": "uf/PE/coberturas.json"
+   },
+   {
+    "uf": "PI",
+    "url": "uf/PI/coberturas.json"
+   },
+   {
+    "uf": "PR",
+    "url": "uf/PR/coberturas.json"
+   },
+   {
+    "uf": "RJ",
+    "url": "uf/RJ/coberturas.json"
+   },
+   {
+    "uf": "RN",
+    "url": "uf/RN/coberturas.json"
+   },
+   {
+    "uf": "RO",
+    "url": "uf/RO/coberturas.json"
+   },
+   {
+    "uf": "RR",
+    "url": "uf/RR/coberturas.json"
+   },
+   {
+    "uf": "RS",
+    "url": "uf/RS/coberturas.json"
+   },
+   {
+    "uf": "SC",
+    "url": "uf/SC/coberturas.json"
+   },
+   {
+    "uf": "SE",
+    "url": "uf/SE/coberturas.json"
+   },
+   {
+    "uf": "SP",
+    "url": "uf/SP/coberturas-1.json"
+   },
+   {
+    "uf": "SP",
+    "url": "uf/SP/coberturas-2.json"
+   },
+   {
+    "uf": "TO",
+    "url": "uf/TO/coberturas.json"
+   }
+  ],
+  "indice": "indice.json",
+  "fotos_hospitais": "fotos-hospitais.json",
+  "indice_coberturas": "indice-coberturas.json",
+  "catalogo_comercial": "catalogo-comercial.json"
+ },
+ "status": "preliminar"
+}

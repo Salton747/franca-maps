@@ -1,0 +1,12 @@
+validação: 0 erros 555 avisos
+erros exemplo: []
+{
+  est: 15656,
+  vis: 14349,
+  pontos: 13821,
+  produtos: 4009,
+  coberturas: 198028,
+  fotos: 123
+}
+Goiânia+Aparecida 23 hospitais
+OK: integridade, referências, iloc, fotos e compactação sem perdas.
