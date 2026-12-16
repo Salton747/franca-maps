@@ -102,3 +102,11 @@ Não aplicado:
 - Comunicados que não puderam ser lidos (Nova Clínica Joinville, Paes Leme/Londrina, Barro Preto e Raja Gabaglia/BH): sem alteração.
 - Arquivos 05 e 06 (2.458 filiais candidatas, 358 pendentes) e 48 endereços CNES de nome apenas semelhante: não publicados, conforme a própria auditoria.
 - RS, PR, RJ e redes credenciadas: sem diretório oficial atual para validar.
+
+## 9.2.0-documental — auditoria complementar (16/12/2026)
+Somente as diferenças da auditoria complementar sobre a 9.1.0; a varredura das 204 regiões não foi repetida.
+- 8 unidades novas da rede própria (7 do diretório HB Saúde/Hapvida e a Clínica Rui Barbosa, João Pessoa); 4 com marcador pelo CNES, 4 sem marcador.
+- Clementina/SP reexibida (diretório oficial, mesmo endereço do CNES); Mirassol e Olímpia confirmadas.
+- Notas de comunicados vigentes: Anápolis, Araucária e Novo Hamburgo.
+- Não aplicados: mudanças com data futura, unidades não comprovadas, candidatos CNES e endereços administrativos.
+- Vínculos por plano preservados: 198.028 relações. Detalhes em AUDITORIA-COMPLEMENTAR-2026-12-16.csv.

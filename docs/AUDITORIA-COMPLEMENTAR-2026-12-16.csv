@@ -1,0 +1,19 @@
+id;local;acao;evidencia
+es_hb_santa_juliana;Santa Juliana/MG;incluida;"Diretório HB Saúde; ponto CNES 2936364 (geocodebr número)"
+es_hb_orindiuva;Orindiúva/SP;incluida;"Diretório HB Saúde; ponto CNES 0174343 (geocodebr número)"
+es_hb_ouroeste;Ouroeste/SP;incluida;"Diretório HB Saúde; ponto CNES 0150819 (geocodebr número)"
+es_hb_potirendaba;Potirendaba/SP;incluida;"Diretório HB Saúde; ponto CNES 9901205 (geocodebr número)"
+es_hb_fernandopolis;Fernandópolis/SP;incluida_sem_marcador;"Diretório HB Saúde; sem coordenada segura"
+es_hb_aparecida_do_taboado;Aparecida do Taboado/MS;incluida_sem_marcador;"Diretório HB Saúde; sem coordenada segura"
+es_hb_sao_francisco_de_sales;São Francisco de Sales/MG;incluida_sem_marcador;"Diretório imprime SP; CEP e CNES indicam MG"
+es_hap_clinica_rui_barbosa;João Pessoa/PB;incluida_sem_marcador;"Página oficial: Av. Rui Barbosa 853, Torre; coordenada oficial 0,0"
+es_cnes_4958764;Clementina/SP;reexibida;Diretório HB Saúde, mesmo endereço do CNES
+es_49ef6d7b740898d083 / es_242cbfc97053628275;Mirassol / Olímpia;confirmadas;"Já visíveis; endereço confirmado"
+es_cnes_8353239;Anápolis/GO;nota;Coleta Vida & Imagem encerrada em 26/09/2026
+es_cnes_9688471;Araucária/PR;nota;Coleta e raio-X transferidos a partir de 15/12/2026
+PA Novo Hamburgo;Novo Hamburgo/RS;nota;Coleta para credenciado MASI a partir de 15/12/2026
+—;Aquarela, Maracanaú II, Madalena, Cidade Vargas;nao_aplicado;"Não citadas no comunicado; páginas com erro ou coordenada inválida"
+—;Blumenau, Araranguá, Indaial, Ribeirão Preto, Londrina;nao_aplicado;Mudanças com data futura (31/12/2026 e 15/01/2027)
+—;Frutal, Votuporanga, Novo Horizonte;nao_aplicado;Endereços administrativos, não assistenciais
+—;Candidatos CNES/CNPJ e anúncios de vagas;nao_aplicado;Sem prova oficial direta
+—;CNES desativados (arquivo 10);sem_efeito;Nenhum presente na base
