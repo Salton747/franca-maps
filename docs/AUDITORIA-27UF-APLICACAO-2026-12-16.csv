@@ -1,0 +1,350 @@
+arquivo;linha;uf;municipio;nome_auditoria;endereco_auditoria;acao_auditoria;decisao;unidade_oficial;fonte
+01;0;AM;Manaus;Coleta Hospital Nilton Lins;Rua Inglaterra, 14 - Flores;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+01;1;BA;Salvador;Clínica Garibaldi;Av. Anita Garibaldi, 391 - Ondina;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;2;BA;Salvador;Clínica Horto Florestal;Av. Juracy Magalhães Júnior, 956 - Rio Vermelho;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;3;CE;Fortaleza;Clínica das Marias;Av. Antônio Sales, 1740 - Dionísio Torres (1º andar);CORRIGIR_LOCALIZACAO;coordenada_oficial_invalida_sem_alteracao;;https://www2.hapvida.com.br/unidades
+01;4;GO;Aparecida de Goiânia;Diagnóstico Vila Aparecida;Rua Silva Bueno, Quadra 12, Lote 22 - Jardim Nova Era (esquina Av. Vilela);CONFERIR_ENDERECO_SIMILAR;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+01;5;GO;Goiânia;Clínica Avenida 85;Av. 85, 2154, Setor Marista;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;6;GO;Goiânia;Clínica Castelo Branco;Av. Castelo Branco, 945, Setor Coimbra;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+01;7;GO;Goiânia;Clínica Setor Oeste;Rua 5, 75, Setor Oeste;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;8;GO;Goiânia;Clínica C-147;Rua C-139, 874, Jardim América;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;9;GO;Goiânia;Laboratório Jardim América Posto 2;Rua C-148, 1289, Jardim América;CONFERIR_SERVICO_COLOCALIZADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;10;GO;Goiânia;Clínica de Cardiologia Jardim América;Rua C-148, 848, Jardim América;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;11;GO;Goiânia;Hapvida Diagnóstico Goiânia;Rua C-149, 1400, Jardim América;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;12;GO;Goiânia;Clínica Nova Suíça;Rua C-267, 115, Nova Suíça;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;13;MA;São Luís;Clínica dos Holandeses;Av. dos Holandeses, 6940 - Calhau;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Holandeses;https://www2.hapvida.com.br/unidades/clinica-holandeses
+01;14;MG;Betim;Unidade Avançada Betim;Rua Edméia Matos Lazzarotti, 2192 - Jardim da Cidade;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+01;15;MG;Contagem;Diagnóstico Lifecenter Contagem;Rua das Mangueiras, 99 - Eldorado;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+01;16;PE;Recife;Hospital Ariano Suassuna;Av. Governador Agamenon Magalhães, 4623 - Ilha do Leite;CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+01;17;PE;Recife;Clínica Ponte Verde;Rua do Espinheiro, 222 - Espinheiro;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;18;PR;Curitiba;Clínica Fanny;Rua Profª Ana de Oliveira Viana, 40 - Fanny;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;19;PR;São José dos Pinhais;Centro Clínico São José dos Pinhais;Av. Rocha Pombo, 1663 - São Cristóvão;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+01;20;RJ;Nova Iguaçu;Clínica José de Assis Ferreira;Rua José de Assis Ferreira, 53 - Chacrinha;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;21;RS;Cachoeirinha;Clínica Cachoeirinha;Av. Lídio Batista Soares, 57 - Quitandinha;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+01;22;RS;Gravataí;Clínica Gravataí;Av. José Loureiro da Silva, 1843 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+01;23;RS;Guaíba;Clínica Guaíba;Av. 20 de Setembro, 370 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+01;24;RS;Novo Hamburgo;Clínica Novo Hamburgo;Rua David Canabarro, 30 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+01;25;RS;São Leopoldo;Pronto Atendimento CCG São Leopoldo;Av. João Alberto, 313 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+01;26;SP;Bauru;Clínica Rodrigues de Abreu;Praça Rodrigues de Abreu, 3-38 - Centro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;27;SP;Campinas;Clínica e Diagnóstico Campinas;Av. João Jorge, 370 - Vila Industrial;PREENCHER_ENDERECO_DOCUMENTADO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+01;28;SP;Santo André;Hospital Santo André;Rua Gertrudes de Lima, 771 - Vila Assunção;CORRIGIR_LOCALIZACAO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+01;29;SP;Sorocaba;Diagnóstico Sorocaba;Rua Cláudio Manoel da Costa, 158 - Jardim Vergueiro;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+01;30;SP;Sorocaba;Clínica dos Voluntários;Rua Santa Clara, 289 - Centro;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;31;SP;São Bernardo do Campo;Diagnóstico Rudge Ramos;Rua Laurindo Ádamo, 40 - Rudge Ramos;PREENCHER_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;32;SP;São Paulo;Clínica Adolfo Pinheiro;Av. Adolfo Pinheiro, 2498 - Santo Amaro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;33;SP;São Paulo;Diagnóstico Itaim Bibi;Av. Engenheiro Luiz Carlos Berrini, 909 - Itaim Bibi;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;34;SP;São Paulo;Clínica e Diagnóstico Autódromo;Av. Interlagos, 6092 - Interlagos;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;35;SP;São Paulo;Diagnóstico Mooca;Av. Paes de Barros, 1875 - Mooca;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;36;SP;São Paulo;Clínica e Diagnóstico Henrique Mazzei;Av. Tucuruvi, 25 - Vila Mazzei;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;37;SP;São Paulo;Diagnóstico Celso Garcia;Praça Pádua Dias, 30 - Tatuapé;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+01;38;SP;São Paulo;Diagnóstico Parque do Carmo;Rua Ken Sugaya, 208 - Itaquera;PREENCHER_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;39;SP;São Paulo;Clínica Ermelino Matarazzo;Rua Tenente Luís Fernando Lobo, 51 - São Miguel Paulista;CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+01;40;SP;São Paulo;Diagnóstico Paraíso;Rua do Paraíso, 41 - Paraíso;PREENCHER_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+01;41;SP;São Vicente;Clínica Vila Cascatinha;Av. Antônio Emmerich, 1226 - Vila Cascatinha;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;42;AL;Maceió;Clínica Fernandes Lima;Av. Fernandes Lima, 139 – Farol;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Fernandes Lima;https://www2.hapvida.com.br/unidades/clinica-fernandes-lima
+02;43;AL;Maceió;Clínica Oldemburgo Paranhos;R. Oldemburgo da Silva Paranhos, 55 – Farol;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Oldemburgo Paranhos;https://www2.hapvida.com.br/unidades/clinica-oldemburgo-paranhos
+02;44;AL;Maceió;Hapvida Diagnóstico Maceió;R. Oldemburgo da Silva Paranhos, 55 – Farol;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Oldemburgo Paranhos;https://www2.hapvida.com.br/unidades/clinica-oldemburgo-paranhos
+02;45;AM;Manaus;Hapclínica Zona Leste;Av. Autaz Mirim, 7602 – Tancredo Neves;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Zona Leste;https://www2.hapvida.com.br/unidades/clinica-zona-leste
+02;46;AM;Manaus;Hapvida Diagnósticos Zona Leste;Av. Autaz Mirim, 7602 – Tancredo Neves;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Zona Leste;https://www2.hapvida.com.br/unidades/clinica-zona-leste
+02;47;AM;Manaus;PA Distrito Industrial;Av. Buriti, 3727 – Distrito Industrial I - Clínico Geral, Pediatria;CORRIGIR_LOCALIZACAO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+02;48;AM;Manaus;PA Cidade Nova;Av. Camapuã, 695 – Cidade Nova - Clínico Geral, Fisioterapia, Pneumologia;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Pronto Atendimento Cidade Nova;https://www2.hapvida.com.br/unidades/pronto-atendimento-cidade-nova
+02;49;AM;Manaus;Hapclínica Silves;Av. Silves, 1658 – Crespo;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Silves;https://www2.hapvida.com.br/unidades/clinica-silves
+02;50;AM;Manaus;Hapclínica Parque 10;Av. Tancredo Neves, 1324 – Parque 10;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Parque Dez;https://www2.hapvida.com.br/unidades/clinica-parque-dez
+02;51;AM;Manaus;Hapclínica Flores;Av. Torquato Tapajós, 5320 – Flores;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Flores;https://www2.hapvida.com.br/unidades/clinica-flores
+02;52;AM;Manaus;Hapvida Diagnóstico Aparecida;R. Alexandre Amorim, 470 – Aparecida;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Aparecida;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-aparecida
+02;53;AM;Manaus;Hapvida Diagnóstico Adrianópolis;R. Teresina, 296 – Adrianópolis;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Adrianópolis;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-adrianopolis
+02;54;AM;Manaus;Laboratório Rio Negro;R. dos Tapajós, 561 – Centro;CONFERIR_SERVICO_COLOCALIZADO;servico_colocalizado_mesmo_endereco;;https://www2.hapvida.com.br/unidades
+02;55;AM;Manaus;Laboratório CPDE;Rua Ramos Ferreira, 1110 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+02;56;BA;Camaçari;Clínica Camaçari;Av. Dr. Manoel Mercês, S/N - Mangueiral;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+02;57;BA;Lauro de Freitas;Hospital Lauro de Freitas;Av. Santos Dumont, 1529 - Estrada do Coco;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+02;58;BA;Salvador;Hapvida Diagnóstico Lucaia;Av. Juracy Magalhães, 1122 – Rio Vermelho;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Lucaia;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-lucaia
+02;59;BA;Salvador;Lab. Dique do Tororó;Av. Vasco da Gama, 206 – Federação;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;60;BA;Salvador;Clínica Vasco da Gama;Av. Vasco da Gama, 309 - Federação;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Vasco da Gama;https://www2.hapvida.com.br/unidades/clinica-vasco-da-gama
+02;61;BA;Salvador;Hapvida Diagnóstico Vasco da Gama;Av. Vasco da Gama, 309 – Federação;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Vasco da Gama;https://www2.hapvida.com.br/unidades/clinica-vasco-da-gama
+02;62;BA;Salvador;Clínica Costa Azul;R. Adelaide F. da Costa, 903 OT - Costa Azul;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Costa Azul;https://www2.hapvida.com.br/unidades/clinica-costa-azul
+02;63;BA;Salvador;PA Cajazeiras;R. Estrada do Coqueiro Grande, 2023;CORRIGIR_LOCALIZACAO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+02;64;BA;Salvador;Clínica Amaralina;R. Fernando de Noronha, 98 - Amaralina;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Amaralina;https://www2.hapvida.com.br/unidades/clinica-amaralina
+02;65;BA;Salvador;Clínica Pituba II;R. Pará, 301 - Pituba;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Pituba II;https://www2.hapvida.com.br/unidades/clinica-pituba-ii
+02;66;BA;Salvador;Clínica Pituba;R. Rio de Janeiro, 253 - Pituba;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Pituba;https://www2.hapvida.com.br/unidades/clinica-pituba
+02;67;BA;Salvador;Hapvida Diagnóstico Cajazeiras;R. da Paz do Coqueiro Grande, 2023 – Cajazeiras;INCLUSAO_ENDERECO_NOVO_CANDIDATO;servico_colocalizado_mesmo_endereco;;https://www2.hapvida.com.br/unidades
+02;68;BA;Salvador;Hapvida Diagnóstico Uruguai;R. do Uruguay, 852;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Uruguai;https://www2.hapvida.com.br/unidades/clinica-uruguai
+02;69;BA;Salvador;PA Uruguai;R. do Uruguay, 852;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Uruguai;https://www2.hapvida.com.br/unidades/clinica-uruguai
+02;70;BA;Salvador;Clínica Uruguai;R. do Uruguay, 852 - Uruguai;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Uruguai;https://www2.hapvida.com.br/unidades/clinica-uruguai
+02;71;BA;Salvador;Clínica Cajazeiras;Shopping Cajazeiras, Piso G2, entrada Coqueiro Grande, 1361 - Cajazeiras;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Cajazeiras;https://www2.hapvida.com.br/unidades/clinica-cajazeiras
+02;72;CE;Fortaleza;Hapclínica Dom Manuel;Av. Dom Manuel, 1395 – Centro;CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+02;73;CE;Fortaleza;Hapvida Diagnóstico Centro II;Av. Heráclito Graça, 100 – Centro;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;74;CE;Fortaleza;Hapvida Diagnósticos Heráclito Graça;Av. Heráclito Graça, 1357 – Centro;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;75;CE;Fortaleza;Hapclínica Conjunto Ceará;Av. Min. Albuquerque Lima, 1421 – Conj. Ceará;CONFERIR_ENDERECO_SIMILAR;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+02;76;CE;Fortaleza;Hapvida Diagnóstico Conj. Ceará;Av. Min. Albuquerque Lima, 228;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+02;77;CE;Fortaleza;Hapclínica Monte Castelo;R. Ribeiro da Silva, 761 – São Gerardo;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;78;CE;Fortaleza;Hapvida Diagnóstico Mário Barreto;R. São Raimundo, 1781 – Cambeba;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;79;CE;Fortaleza;PA Mário Barreto;R. São Raimundo, 1781 – Cambeba;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;80;CE;Fortaleza;Hapclínica Messejana;R. Ten. Jurandi Alencar, 234 – Messejana;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+02;81;CE;Fortaleza;Laboratório Messejana;R. Ten. Jurandir Alencar, 234 – Messejana;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+02;82;DF;Brasília;Clínica Gama;Quadra EQ 47-49, Projeção 4, Setor Central – Gama;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+02;83;DF;Brasília;Hapvida Diagnóstico Gama;Quadra EQ 47-49, Projeção 4, Setor Central – Gama;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;84;DF;Brasília;Clínica Taguatinga Sul;R. 312, QS 05, Lote 10/12 – Areal (Águas Claras);INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;85;DF;Brasília;Hapvida Diagnóstico Hospital Brasiliense;SEPS 713/913 – Asa Sul;CONFERIR_LOGRADOURO_QUADRA_LOTE;servico_colocalizado_mesmo_endereco;;https://www2.hapvida.com.br/unidades
+02;86;DF;Brasília;Clínica Taguatinga Norte;SHN Área Especial 4, Loja 12 – Taguatinga Norte;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Taguatinga Norte;https://www2.hapvida.com.br/unidades/clinica-taguatinga-norte
+02;87;DF;Brasília;Hapvida Diagnóstico Taguatinga Norte;SHN Área Especial 4, Loja 12 – Taguatinga Norte;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Taguatinga Norte;https://www2.hapvida.com.br/unidades/clinica-taguatinga-norte
+02;88;DF;Brasília;Clínica Asa Sul;ST SHCS CR QD 515, Bloco B, 14 – Asa Sul;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+02;89;GO;Edéia;Clínica/PA Hapvida Edéia;Av. Presidente Kennedy, 276 - Setor Alegrete;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;90;GO;Goiânia;Clínica Rio Araguaia;Av. T-1, Qd. 74, Lt. 08 - Setor Bueno;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;91;GO;Goiânia;Clínica Setor Bueno;Av. T-2, Qd. 92, Lt. 4, 266 - Setor Bueno;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;92;MA;São Luís;HapClínica São Luís (Centro);Av. Guaxenduba, 260 – Centro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;93;MA;São Luís;Laboratório Cohab;Av. Jerônimo Albuquerque, 619 – Cohab;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;94;MA;São Luís;HapClínica Cohab;Av. Jerônimo de Albuquerque, 619 – Cohab;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;95;MA;São Luís;HapClínica Lia Varella;Av. Senador Vitorino, 1956 – Areinha;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+02;96;MA;São Luís;Laboratório Lia Varella;Av. Senador Vitorino, 1956 – Areinha;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;97;MG;Belo Horizonte;Diagnóstico Venda Nova;R. Dr. Álvaro Camargos, 2002 – São João Batista;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;98;MS;Campo Grande;Hapvida Diagnóstico Carandá Bosque;Av. Mato Grosso, 5151, 1º andar – Carandá Bosque;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;99;MS;Campo Grande;Clínica Jardim dos Estados;R. Antônio Maria Coelho, 2926 – Jardim dos Estados;REEXIBIR_SE_VALIDADO;ja_existe_visivel_mesmo_endereco;;
+02;100;MS;Campo Grande;Hapvida Diagnóstico Dom Aquino;R. Dom Aquino, 1682 – Amambai;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Dom Aquino;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-dom-aquino
+02;101;MS;Campo Grande;Hapvida Diagnóstico Centro;R. Dom Aquino, 2274 – Centro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Campo Grande;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-campo-grande
+02;102;MT;Rondonópolis;Pronto Atendimento Rondonópolis;Rua Agostinho de Figueiredo, 60 - Jardim Guanabara;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+02;103;PA;Ananindeua;PA Ananindeua;BR-316, km 2, 90 – Guanabara;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;104;PA;Ananindeua;Pronto Atendimento Ananindeua;Rodovia BR-316, 90 - Guanabara (km 2);CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;105;PA;Belém;Hapvida Diagnóstico Nazaré;Av. Alcindo Cacela, 1581 – Nazaré;CONFERIR_SERVICO_COLOCALIZADO;servico_colocalizado_mesmo_endereco;;https://www2.hapvida.com.br/unidades
+02;106;PA;Belém;Clínica Conselheiro;Av. Conselheiro Furtado, 1885 – Cremação;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Conselheiro;https://www2.hapvida.com.br/unidades/clinica-conselheiro
+02;107;PA;Belém;Hapvida Diagnóstico Rio Mar;Tv. Antônio Baena, 527 – Marco;CORRIGIR_LOCALIZACAO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+02;108;PA;Belém;Clínica Lomas Valentinas;Tv. Lomas Valentina, 1140 – Pedreira;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Lomas Valentinas;https://www2.hapvida.com.br/unidades/clinica-lomas-valentinas
+02;109;PA;Belém;Hapvida Diagnóstico Lomas;Tv. Lomas Valentina, 1186;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Lomas;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-lomas
+02;110;PA;Belém;Laboratório Batista Campos;Tv. Padre Eutíquio, 1983;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Laboratório Batista Campos;https://www2.hapvida.com.br/unidades/laboratorio-batista-campos
+02;111;PA;Belém;Clínica Batista Campos;Tv. Padre Eutíquio, 1983 – Batista Campos;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Laboratório Batista Campos;https://www2.hapvida.com.br/unidades/laboratorio-batista-campos
+02;112;PB;João Pessoa;Centro Diagnóstico por Imagem;Av. Júlia Freire, 1058 – Expedicionários;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;113;PB;João Pessoa;Laboratório Expedicionários;Av. Júlia Freire, 1058 – Expedicionários;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;114;PE;Cabo de Santo Agostinho;Hospital e Hapclínica Cabo;Av. Presidente Vargas, 428 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+02;115;PE;Jaboatão dos Guararapes;Clínica Piedade;Av. B. Vieira de Melo, 788 - Piedade – Jaboatão dos Guararapes;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Piedade;https://www2.hapvida.com.br/unidades/clinica-piedade
+02;116;PE;Recife;Clínica Conselheiro Aguiar;Av. Conselheiro Aguiar, 3763 - Boa Viagem;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+02;117;PE;Recife;Laboratório Agamenon Magalhães;Av. Gov. Agamenon Magalhães, 107;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+02;118;PE;Recife;Laboratório Caxangá;Av. Prof. Moraes Rego, 314 – Iputinga;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;119;PE;Recife;Laboratório Ilha do Leite;R. Dr. João Asfora, 65 – Ilha do Leite;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Laboratório Ilha do Leite;https://www2.hapvida.com.br/unidades/laboratorio-ilha-do-leite
+02;120;PE;Recife;Hapclínica Boa Viagem;R. Dálhia, 95 - Boa Viagem / Setúbal;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+02;121;PE;Recife;Hapvida Diagnósticos Casa Forte;R. Edson Álvares, 370 – Casa Forte;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;122;PE;Recife;Laboratório Parque Amorim;R. Fernandes Vieira, 699 – Boa Vista;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;123;PE;Recife;Laboratório Zona Sul;R. João Cardoso Aires, 647 – Setúbal;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;124;PE;Recife;Laboratório Boa Vista;R. Paissandu, 767 – Boa Vista;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;125;PE;Recife;PA Derby;R. da Baixa Verde, 305 - Derby;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Pronto Atendimento Derby;https://www2.hapvida.com.br/unidades/pronto-atendimento-derby
+02;126;PE;Recife;Clínica Graças;R. da Hora, 543 - Espinheiro;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+02;127;PE;Recife;Laboratório Paissandú;R. do Paissandú, 738 – Boa Vista;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;128;PE;Vitória de Santo Antão;Cerpe Vitória de Santo Antão;Rua Dr. José Augusto, 641 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;129;PI;Teresina;Clínica Teresina;Av. Honório de Paiva, 383, primeiro piso – Centro, CEP 64049-250;CORRIGIR_LOCALIZACAO;coordenada_oficial_0_0_sem_alteracao;;https://www2.hapvida.com.br/unidades
+02;130;PR;Campo Largo;Frischmann Aisenhgart;Rua Marechal Deodoro, 496 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;131;PR;Curitiba;CC Boqueirão (Carmo);Av. Mal. Floriano Peixoto, 7477 – Boqueirão;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;132;PR;Curitiba;NotreLabs Boqueirão;Av. Mal. Floriano Peixoto, 7481 – Boqueirão;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;133;PR;Curitiba;NotreLabs CMD;Av. Nossa Sra. da Luz, 2169 – Jardim Social;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;134;PR;Curitiba;CC Pinheirinho;Av. Winston Churchill, 1654 – Pinheirinho;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;135;PR;Curitiba;CC São Lourenço;R. Cel. Brasilino Moura, 80 – São Lourenço;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;136;PR;Curitiba;NotreLabs Água Verde;R. Dr. Alexandre Gutierrez, 574 – Água Verde;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;137;PR;Curitiba;CC Centro;R. Monsenhor Celso, 98 (3º–5º andar);INCLUSAO_ENDERECO_NOVO_CANDIDATO;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+02;138;PR;Curitiba;NotreLabs Centro;R. Monsenhor Celso, 98 – Centro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+02;139;PR;Curitiba;NotreLabs Pinheirinho;R. Winston Churchill, 1644 – Capão Raso;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;140;PR;Quatro Barras;Frischmann Aisengart;Av. 25 de Janeiro, 271 - Anexo Intersaúde;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;141;RJ;Duque de Caxias;CC Duque de Caxias;R. Prof. José de Souza Herdy, 1216, box 310 – Jardim 25 de Agosto - Duque de Caxias (Região Metropolitana);CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+02;142;RJ;Niterói;CC Niterói;Tv. Elzir de Almeida Brandão, 70 – térreo do Hospital Santa Martha, Santa Rosa - Niterói (Região Metropolitana);CORRIGIR_LOCALIZACAO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;143;RJ;Rio de Janeiro;Unidade Avançada Cidade Nova;R. Pinto de Azevedo, 105 – Cidade Nova;CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+02;144;RJ;São Gonçalo;CC São Gonçalo;R. Dr. Alfredo Backer, 191 – Mutondo - São Gonçalo (Região Metropolitana);CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+02;145;RN;Natal;Laboratório Zona Sul;Av. Alameda das Acácias, 4421 – Neópolis;INCLUSAO_ENDERECO_NOVO_CANDIDATO;ja_existe_visivel_mesmo_endereco;;
+02;146;RN;Natal;Clínica Zona Norte;Av. Bacharel Tomaz Landim, 1022 – Igapó;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Zona Norte;https://www2.hapvida.com.br/unidades/clinica-zona-norte
+02;147;RN;Natal;Laboratório Zona Norte;Av. Bacharel Tomaz Landim, 1022 – Igapó;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Zona Norte;https://www2.hapvida.com.br/unidades/clinica-zona-norte
+02;148;RN;Natal;PA Zona Norte;Av. Bel. Tomaz Landim, 1022 – Igapó;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Clínica Zona Norte;https://www2.hapvida.com.br/unidades/clinica-zona-norte
+02;149;RN;Natal;Clínica Zona Sul (Candelária);Av. Sen. Salgado Filho, 4420 – Candelária;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;150;RN;Natal;Hapvida Diagnóstico Alecrim;R. Presidente Quaresma, 967 – Alecrim;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;151;RS;Porto Alegre;Clínica da Mulher;Av. Cristóvão Colombo, 542 – Floresta;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;152;RS;Viamão;Clínica Viamão CCG;Rua Reverendo Américo Vespúcio Cabral, 96;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;ja_existe_visivel_mesmo_endereco;;
+02;153;SC;Jaraguá do Sul;Hospital Jaraguá Medicina Nuclear;Rua Professor Adejaime Reitz, 30 - Centro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;154;SE;Aracaju;Laboratório Hermes Fontes;Av. Hermes Fontes, 160 – Suíça;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;155;SE;Aracaju;Diagnóstico Aracaju;R. Campo do Brito, 1180 – São José;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;156;SE;Aracaju;Hapvida Diagnóstico Centro Aracaju;R. Itabaianinha, 66 – Centro;CORRIGIR_LOCALIZACAO;ja_existe_visivel_mesmo_endereco;;
+02;157;SE;Itabaiana;Clínica Primavera (Policlin) Itabaiana;Av. Ivo de Carvalho, 258 - Centro;CONFERIR_ENDERECO_REGISTRO_SEM_ENDERECO_PESQUISADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;158;SP;São Paulo;Hapvida Diagnóstico Penha;Av. Amador Bueno da Veiga, 195 – Penha de França;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;159;SP;São Paulo;Diagnóstico Higienópolis;Av. Angélica, 1023 - Higienópolis;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Angélica - Ressonância Magnética;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-ressonancia
+02;160;SP;São Paulo;Hapvida Diagnóstico Angélica;Av. Angélica, 1045 – Higienópolis;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;161;SP;São Paulo;Unidade Avançada Brigadeiro;Av. Brigadeiro Luís Antônio, 3797 – Paraíso;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;162;SP;São Paulo;Hapvida Diagnóstico Santana;Av. Cruzeiro do Sul, 2977 – Santana;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;163;SP;São Paulo;Diagnóstico Santana;Av. Cruzeiro do Sul, 3436 - Santana;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;164;SP;São Paulo;Diagnóstico Itaim Bibi;Av. Eng. Luís Carlos Berrini, 909 - Itaim Bibi;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;165;SP;São Paulo;NotreLabs Barra Funda;Av. Francisco Matarazzo, 612 – Água Branca;CONFERIR_SERVICO_COLOCALIZADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;166;SP;São Paulo;Diagnóstico Interlagos;Av. Interlagos, 2825 - Interlagos;CONFERIR_SERVICO_COLOCALIZADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;167;SP;São Paulo;Diagnóstico Autódromo;Av. Interlagos, 6092 - Interlagos;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;168;SP;São Paulo;Diagnóstico Itaquera;Av. Itaquera, 7426;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;169;SP;São Paulo;CC Itaquera;Av. Itaquera, 7426 – Vila Carmosina;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;170;SP;São Paulo;Diagnóstico Santo Amaro;Av. João Dias, 102 - Santo Amaro;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;171;SP;São Paulo;Diagnóstico Celso Garcia;Praça Pádua Dias, 25 - Tatuapé;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;172;SP;São Paulo;Hapvida Diagnóstico Tatuapé (Bom Sucesso);R. Bom Sucesso, 348 – Tatuapé;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;173;SP;São Paulo;Diagnóstico Penha Guaiaúna;R. Guaiaúna, 280 – Penha;PREENCHER_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;174;SP;São Paulo;Hapvida Diagnóstico Hermínio Lemos;R. Hermínio Lemos, 385 – Cambuci;CONFERIR_SERVICO_COLOCALIZADO;servico_colocalizado_mesmo_endereco;;https://www2.hapvida.com.br/unidades
+02;175;SP;São Paulo;Hapvida Diagnóstico Itaquera;R. Santa Cruz do Piauí, 17 – Itaquera;INCLUSAO_ENDERECO_NOVO_CANDIDATO;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Itaquera;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-itaquera
+02;176;SP;São Paulo;CC São Miguel;R. Ten. Luís Fernando Lobo, 51 – São Miguel Paulista;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+02;177;SP;São Paulo;Diagnóstico Vila Carrão;Rua Antônio de Barros, 2102 - Vila Carrão;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;178;SP;São Paulo;Diagnóstico Salvalus;Rua Hipódromo, 987 - Mooca;CONFERIR_SERVICO_COLOCALIZADO;ja_existe_visivel_mesmo_endereco;;
+02;179;SP;São Paulo;Diagnóstico Butantã;Rua M.M.D.C., 18 - Butantã;INCLUSAO_ENDERECO_NOVO_CANDIDATO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+02;180;SP;São Paulo;Diagnóstico Santo Amaro;Rua São José, 49 - Santo Amaro;REEXIBIR_SE_VALIDADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;181;AM;Manaus;Pronto Atendimento Cidade Nova;Av. Camapuã, 08 - Cidade Nova;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;182;AM;Manaus;Clínica Palmares;Av. Cosme Ferreira, 5360, Zumbi dos Palmares;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;183;AM;Manaus;Clínica Vieiralves;Rua João Valério, 85 - São Geraldo;ENDERECO_HISTORICO_DIVERGE_2026;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;184;AM;Manaus;Hospital Rio Amazonas;Rua Professor Marciano Armond, 1401 – São Francisco;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;185;AM;Manaus;Clínica Andrianópolis;Rua Terezinha, 296 - Adrianópolis;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;186;BA;Alagoinhas;Hospital Cetro;Rua Elvira Dórea, 1 - Centro, Alagoinhas Velha;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;187;BA;Alagoinhas;Clínica Alagoinhas;Tv. Dantas Bião, S/N - Alagoinhas Velha;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+03;188;BA;Camaçari;Diagnóstico Dois de Maio;Rua Dois de Maio, 7 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Diagnóstico Dois de Maio;https://www2.hapvida.com.br/unidades/diagnosticos-dois-de-maio
+03;189;BA;Candeias;Clínica Cidade de Candeias;Rod. BA, 578 - Urbis 1;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;190;BA;Lauro de Freitas;Hospital Lauro de Freitas;Rod. BA, 2077 - Centro;ENDERECO_HISTORICO_DIVERGE_2026;ja_existe_na_base;;https://www2.hapvida.com.br/unidades
+03;191;BA;Salvador;Diagnóstico Locaia;Av. Juracy Magalhães Júnior, 1122 – Rio Vermelho;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Lucaia;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-lucaia
+03;192;BA;Salvador;Clínica Costa Azul;Rua Adelaide Fernandes da Costa, 903 - Costa Azul;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Costa Azul;https://www2.hapvida.com.br/unidades/clinica-costa-azul
+03;193;BA;Salvador;Clínica Pituba II;Rua Minas Gerais, 544 - Pituba;ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;194;BA;Salvador;Clínica Uruguai;Rua do Uruguai, 852 - Uruguai;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Uruguai;https://www2.hapvida.com.br/unidades/clinica-uruguai
+03;195;CE;Fortaleza;Diagnóstico Parangaba;Av. Carlos Amora, 150 - Parangaba;ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;196;CE;Fortaleza;Hospital Aldeota;Av. Pe. Antônio Tomás, 2056 - Aldeota;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;197;CE;Fortaleza;Clínica Presidente Kennedy;Av. Sgt Hermínio Sampaio, 3100 - Sala 501 a 521 - Presidente Kennedy;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+03;198;CE;Fortaleza;Clínica Monte Castelo;Rua Ribeiro da Silva, 763 - Monte Castelo;ENDERECO_HISTORICO_DIVERGE_2026;ja_existe_visivel_mesmo_endereco;;
+03;199;CE;Fortaleza;Clínica Rodrigues Júnior;Rua Rodrigues Júnior, 1280 - Centro;ENDERECO_HISTORICO_DIVERGE_2026;ja_existe_visivel_mesmo_endereco;;
+03;200;CE;Juazeiro do Norte;Hospital Padre Cícero;Av. Padre Cícero, S/N, KM 02 - Triângulo;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_na_base;;https://www2.hapvida.com.br/unidades
+03;201;CE;Juazeiro do Norte;Clínica Padre Cícero;Rua São José, 836 - Centro;CONFERIR_DIVERGENCIA_DE_ENDERECO;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;202;CE;Maracanaú;Hospital Ana Lima;Av. Contorno, S/N - Pajuçara;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;203;CE;Maracanaú;Clínica Maracanaú;Av. Parque Comercial, S/N - Distrito Industrial;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Maracanaú;https://www2.hapvida.com.br/unidades/clinica-maracanau
+03;204;CE;Pacajus;;Rua Naide Costa Menezes, 405 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;205;CE;São Gonçalo do Amarante;;Av. Antônio Brasileiro, 06 - Pecém, São Gonçalo do;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;206;CE;São Gonçalo do Amarante;Clínica do Cajueiro;Rua Francisco Câncio, 524 - Pecém;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;207;DF;Brasília;Clínica Taguatinga Sul;Rua 312, QS 05, LOTE 10 E 12, S/N - Areal (Águas Claras);ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;208;GO;Anápolis;Clínica Rio João Leite;Av. Senador José Lourenço Dias, 594 - Centro;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;209;GO;Anápolis;Clínica Setor Central;Rua Coronel Batista, 83 - Setor Central;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;210;GO;Aparecida de Goiânia;Clínica Mineira de Aparecida;Avenida Mineira, S/N, Quadra 07, Lote 13 - Jardim Nova Era;ENDERECO_HISTORICO_DIVERGE_2026;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+03;211;GO;Aparecida de Goiânia;Diagnóstico Vila Aparecida;R. Lote 11, - Vila Brasilia;ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;212;GO;Chapadão do Céu;Clínica Chapadão do Céu;Rua Ipê Leste, 377 - Cidade Jardim;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;213;GO;Goiânia;;Av. 85, 2138 - Setor Marista;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;214;GO;Goiânia;Clínica Setor Bueno;Av. T-2, 2787, Quadra 98, Lote 4 - Setor Bueno;ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;215;GO;Goiânia;Clínica Nova Suíça;Rua C 267, S/N, Quadra 603, Lote 13 - Nova Suíça;ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;216;GO;Quirinópolis;Clínica Quirinópolis;Av. Garibaldi Teixeira, 122 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Quirinópolis;https://www2.hapvida.com.br/unidades/clinica-quirinopolis
+03;217;GO;Rio Verde;Clínica Rio Verde;Rua Rosulino Ferreira Guimarães, 1082, Quadra 06, Lote 22 - Setor Central;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;218;MA;São Luís;Clínica Lia Varela;Av. Senador Vitorino Freire, 1956, Areinha;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;219;MA;São Luís;Clínica Areinha;Av. Senador Vitorino Freire, 1986, Areinha;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;220;MA;São Luís;Hospital Guarás;Rua Armando Vieira da Silva, S/N - Bairro de Fátima;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_na_base;;https://www2.hapvida.com.br/unidades
+03;221;MG;Belo Horizonte;HVC Day (Edifício Minerva) Clínica Barreiro Clinica Octaviano Neves Unidade Avançada Venda;Rua Domingos Vieira, 561, Santa Efigênia;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;222;MG;Belo Horizonte;Diagnóstico Efigênia;Rua Rio Grande do Norte, 441 - Santa Efigênia;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;223;MG;Belo Horizonte;;Rua Rio Grande do Sul, 620 - Barro Preto;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;224;MG;Contagem;Hospital Lifecenter;Rua das Mangueiras, 150 - Eldorado;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;225;MG;Divinópolis;Centro Clínico Divinópolis;Av. Sete de Setembro, 951 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;226;MG;Nova Serrana;Hospital Santa Mônica - Nova Serrana;Rua João Caetano Campos, 480 - Bairro Francisco Lucas;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;227;MG;Uberaba;Triângulo Sul;Av. Santa Beatriz da Silva, 1861 - São Benedito;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;mantida_oculta_comunicado_encerramento_diagnostico;;https://www2.hapvida.com.br/unidades
+03;228;MG;Uberaba;Santa Maria, Uberaba - MG;Rua Ituiutaba, 577, Anexo 555 - São Benedito;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;mantida_oculta_comunicado_encerramento_coleta;;https://www2.hapvida.com.br/unidades
+03;229;MS;Aparecida do Taboado;Clínica HB Saúde - Unidade;Rua Duque de Caxias, 4049 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;230;MS;Campo Grande;- Clínica Monte Castelo;Rua Dr. Dolor Ferreira de Andrade, 616 - Monte Castelo;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;231;MS;Dourados;;Av. Pres. Vargas, 2145 - Cohafaba III Plano;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;232;MS;Dourados;Clínica Dourados;Rua Ciro Melo, 1470 - Jardim Central;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Pronto Atendimento Dourados;https://www2.hapvida.com.br/unidades/pronto-atendimento-dourados-1
+03;233;MS;Inocência;Clínica Inocência;Rua João Batista Parreira, 539 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;234;MS;Naviraí;Clínica Naviraí;Rua Nagoya, 140 - Centro;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;235;MS;Rio Brilhante;Clínica Rio Brilhante;Rua Dr. Júlio Siqueira Maia, 591 – Centro;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;236;MS;Três Lagoas;;Av. Capitão Olinto Mancini, 2560 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Guarani;https://www2.hapvida.com.br/unidades/clinica-guarani
+03;237;MT;Rondonópolis;Clínica Jardim Guanabara;Rua Getúlio Vargas, 49 - Jardim Guanabara I;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;238;PA;Belém;Medicina Preventiva Conselheiro;Av. Conselheiro Furtado, 1855 - Cremação;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;239;PA;Belém;Clínica Augusto Montenegro;Rod. Augusto Montenegro, 55 - Parque Verde;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;240;PA;Belém;Clínica Mundurucus;Rua Quintino, 2313 - Cremação;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;241;PA;Belém;Hospital Riomar;Tv. Antônio Baena, 537 – Marco;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;242;PA;Belém;;Tv. do Chaco, 2429 - Marco;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;243;PA;Marabá;Diagnóstico Via Principal 08;Av. Vp-Oito, 16 - Vila Militar Pres. Castelo Branco;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;244;PA;Parauapebas;Clínica Rio Azul;Rua Rio Azul, 149 - Beira Rio;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;245;PB;Campina Grande;Pronto Atendimento Campinense;Rua Doutor Severino Ribeiro Cruz, 265 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;246;PB;João Pessoa;Diagnóstico Epitácio Pessoa;Av. Presidente Epitácio Pessoa, 1605 – Lot. da Propriedade Veado Sobradinho;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;247;PE;Goiana;;Av. Marechal Deodoro da Fonseca, 234 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Pronto Atendimento Goiana;https://www2.hapvida.com.br/unidades/pronto-atendimento-goiana
+03;248;PE;Jaboatão dos Guararapes;Clínica Piedade;Av. Bernardo Vieira de Melo, 788 - Piedade;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Piedade;https://www2.hapvida.com.br/unidades/clinica-piedade
+03;249;PE;Recife;;Praça Maciel Pinheiro, 360, Boa Vista;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;250;PI;Teresina;Diagnóstico Teresina;Rua Eliseu Martins, 1672 – Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;251;PI;Teresina;Clínica Dib Tajra;Rua São Pedro, 3125 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;252;PR;Curitiba;Centro Clínico;Av. Marechal Floriano Peixoto, 7477 - Boqueirão;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;253;PR;Curitiba;NotreLabs CMD;Av. Nossa Senhora da Luz, 2169 - Jardim Social;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;254;PR;Curitiba;Hospital Mateus Leme;Rua Mateus Leme, 2600 - São Francisco;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;255;PR;Londrina;Hospital Bela Suíça;Rua Adhemar Pereira de Barros, 1199 - Bela Suíça;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;256;RJ;Rio de Janeiro;Hospital Notrecare Rio;Rua Silva Teles, 52 – Andaraí;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;257;RJ;Rio de Janeiro;;Rua das Marrecas, 20 - Loja A - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;258;RN;Ipanguaçu;Diagnóstico Ipanguaçu;Av. Luiz Gonzaga, 644 – Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;259;RN;Mossoró;Clínica Rodolfo Fernandes;Av. Diocesana, 260 - Nova Betânia;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;260;RN;Natal;Clínica Zona Norte;Av. Bacharel Tomaz Landim, 1211 - Jardim Lola;ENDERECO_HISTORICO_DIVERGE_2026;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;261;RN;Natal;Clínica Lagoa Nova;Rua Anísio de Souza, 2545 - Candelária;CONFERIR_ENDERECO_SIMILAR;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;262;RS;Montenegro;Clínica Montenegro;Rua Buarque de Macedo, 145 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;263;RS;Rio Grande;Clínica Rio Grande;Rua Ribeiro Coutinho, 65 - Vila Junção;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;264;SC;Blumenau;Clínica Blumenau Itoupava;Rua Doutor Pedro Zimmermann, 7607;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;265;SC;Gaspar;Clínica Gaspar;R. Pref. Leopoldo Schramm, 64, Loja Térrea - Coloninha;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;266;SC;Indaial;Clínica Indaial;Rua Marechal Deodoro da Fonseca, 252, Sala 01, 02 e 03 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;267;SC;Jaraguá do Sul;Clínica Jaraguá (Barra);Rua Bertha Weege, 484, Sala 4 e 5 - Barra do Rio Cerro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Centro Clínico Barra;https://www2.hapvida.com.br/unidades/centro-clinico-barra
+03;268;SC;Joinville;Clínica Zona Leste Joinville;Rua Prefeito Helmuth Fallgatter, 3365 - Boa Vista;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;269;SE;Aracaju;;Av. Engenheiro Gentil Tavares, 831 - Getúlio Vargas;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_visivel_mesmo_endereco;;
+03;270;SE;Aracaju;Clínica São José;Tv. Juca Barreto, 177 - São José;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;271;SP;Americana;;Rua Fortunato Basseto, 157 - Vila Medon;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;272;SP;Araraquara;;Av. Djalma Dutra, 255 - Vila Furlan;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;273;SP;Araraquara;;Av. Joaquim Alves, 56 – Jardim Primavera;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;274;SP;Araras;Clínica Araras;Rua José Marangoni, 120 - Vila Pastorello;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;275;SP;Arujá;Clínica Arujá;Av. João Manoel, S/N - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;pagina_oficial_sem_identificador_sem_alteracao;;https://www2.hapvida.com.br/unidades
+03;276;SP;Bauru;;Rua Antônio Alves, 17-26 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;correspondencia_falsa_descartada;;https://www2.hapvida.com.br/unidades
+03;277;SP;Bauru;Hospital Bauru;Rua Gustavo Maciel, 1585 - Centro;CONFERIR_DIVERGENCIA_DE_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;278;SP;Campinas;Hapvida NotreLabs Campinas;Av. Prefeito Passos, nº 295 - Jd. Guanabara;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Campinas;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-campinas
+03;279;SP;Campinas;Centro Clínico Andrade Neves I;Rua Mal. Deodoro, 134 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;280;SP;Carapicuíba;Centro Clínico Carapicuíba;Av. Tâmara, 311 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;281;SP;Carapicuíba;Hapvida NotreLabs Carapicuiba;Rua Atilio Tolaine, altura nº 30 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;282;SP;Cotia;Centro Clínico Nova Vida Cotia;Av. N. Sra. de Fátima, 1717 - Vila Monte Serrat;CONFERIR_DIVERGENCIA_DE_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;283;SP;Cotia;Centro Clínico Cotia;Av. Professor Joaquim Barreto, 74 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;284;SP;Descalvado;;Rua Conselheiro Antônio Prado, 159 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;285;SP;Franca;s/n - São José, Franca - SP;Av. Dr. Ysmael Alonso Y Alonso, 2001 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;286;SP;Franca;Hospital Regional de Franca;R. Dr. Fernando Faleiros de Lima, 2233 – São José;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;287;SP;Franca;;Rua Doutor Marrey Junior, s/n - São José;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;288;SP;Guariba;;Rua Rui Barbosa, 958 - Centro;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;289;SP;Guarulhos;Centro Clínico Guarulhos I;Av. Doutor Timóteo Penteado, 1168 – Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;290;SP;Guarulhos;Centro Clínico Guarulhos II;Rua Cabo João Teruel Fregoni, 555 – Pte. Grande;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;291;SP;Ibaté;Clínica Ibaté;Av. São João, 785 - Centro;CONFERIR_DIVERGENCIA_DE_ENDERECO;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;292;SP;Jaboticabal;Laboratório São Francisco;Rua Mário de Campos, 872 - Jardim São Marcos;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;293;SP;Jandira;Centro Clínico Nova Vida - Jandira I;Rua Conceição Sammaritano, 219 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;294;SP;Jandira;Centro Clínico Nova Vida - Jandira II;Rua Henrique Sammartino, 143 - Vila Anita Costa;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_correta_oficial;;https://www2.hapvida.com.br/unidades
+03;295;SP;Jundiaí;Hospital Paulo Sacramento;Rua Quinze de Novembro, 865 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;296;SP;Leme;;Av. Dr. Jambeiro Costa, 850 - Jardim Amália;INCLUSAO_CANDIDATA_ENDERECO_GUIA;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;297;SP;Limeira;Clínica Oncologica;Rua Dr Trajano de B Camargo, 1445 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica de Oncologia de Limeira;https://www2.hapvida.com.br/unidades/clinica-de-oncologia-de-limeira
+03;298;SP;Limeira;Clínica Médica;Rua São Benedito, 47 - Vila Fascina;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Clínica Via Fascina;https://www2.hapvida.com.br/unidades/clinica-via-fascina
+03;299;SP;Lins;Hospital Lins;Av. Nicolau Zarvos, 1640 - Jardim Aeroporto;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;300;SP;Luís Antônio;;Rua Américo de Araújo Píres, 182 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_visivel_mesmo_endereco;;
+03;301;SP;Marília;;Av. Castro Alves, 1701 e 1717 - Somenzari;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;302;SP;Mauá;;Rua dos Bandeirantes, 570 - Vila Bocaina;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;303;SP;Mirassol;Hospital HB Saúde – Mirassol;Av. Eliezer Magalhaes, 2507 - Lot. Jardim Marilu;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+03;304;SP;Mogi das Cruzes;Clínica Mogi das Cruzes;Rua Engenheiro Eugênio Motta, 255 – Jardim Santista;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;305;SP;Novo Horizonte;;Rua Vinte e Oito de Outubro, 586-662;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;306;SP;Orlândia;;Rua Dezoito, 565 - Jardim Teixeira;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_na_base;;https://www2.hapvida.com.br/unidades
+03;307;SP;Osasco;Centro Clínico Autonomistas;Av. dos Autonomistas, 2606 - Centro;CONFERIR_DIVERGENCIA_DE_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;308;SP;Osasco;Hapvida NotreLabs Hapvida NotreLabs Osasco;Rua Itabuna, 76 - Jd. Agu;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;309;SP;Piracicaba;;Rua Frei Evaristo de Santa Ursula, 122, Nova Piracicaba;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;310;SP;Pirassununga;;R. 15 de Novembro, 777 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;311;SP;Pitangueiras;;R. Iguaçu, 358 - Jardim Brasília;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;312;SP;Ribeirão Preto;Diagnóstico São Francisco - Hemac;Av. Independência, 1344 - Jardim Sumaré;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;313;SP;Ribeirão Preto;Clínica Garibaldi Unidade de Oncologia - Unidade de Fisioterapia (HSF);Av. Sen. César Vergueiro, 279 - Jardim Sao Luiz;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;314;SP;Ribeirão Preto;;R. Mal. Deodoro, 1591 - Jardim Sumaré;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_visivel_mesmo_endereco;;
+03;315;SP;Ribeirão Preto;Vista;Rua Altino Arantes, 656 - Jardim Sumaré;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;316;SP;Ribeirão Preto;Clínica Garibaldi;Rua Garibaldi, 1148 – Centro;NAO_REATIVAR_SE_ENCERRAMENTO_CONFIRMADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;317;SP;Ribeirão Preto;Ribeirão Preto - SP;Rua Garibaldi, 1280 – Centro;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;318;SP;Ribeirão Preto;Diagnóstico Alto da Boa Vista;Rua Marechal Deodoro, 1591;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;319;SP;Santa Rita do Passa Quatro;;Rua Inácio Ribeiro, 423 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;so_unidade_administrativa_no_endereco;;https://www2.hapvida.com.br/unidades
+03;320;SP;Santo André;;Av. Dom Pedro II, 2213 - Bairro Jardim;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;321;SP;Santo André;;Rua General Glicério, 477 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;322;SP;Santo André;;Rua Pref. Justino Paixão, 85 - Centro;CONFERIR_ENDERECO_SIMILAR;ja_existe_visivel_mesmo_endereco;;
+03;323;SP;Serrana;;Rua Particular, 2 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;324;SP;Sertãozinho;;Rua Voluntário Otto Gomes Martins, 1671, Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;325;SP;Sorocaba;- **Centro Clínico Trujillo II;Av. Doutor Armando Sales de Oliveira, 150 - Vila Trujillo;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;326;SP;Sorocaba;- **Centro Clínico Trujillo I;Av. Doutor Armando Sales de Oliveira, 290 - Vila Trujillo;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;327;SP;Sorocaba;Centro Clínico Modelo Centro Clínico Penha Centro Clínico Rodrigues Notrelife 50+ Sorocaba;Rua Domingos Fernandes, 198 - Vila Trujillo;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;328;SP;Sumaré;Hapvida NotreLabs;Rua Maximo Biondo, 310 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Sumaré;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-sumare
+03;329;SP;Suzano;Centro Clínico Suzano;Rua Nelson Pacheco, 663 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;330;SP;São Bernardo do Campo;;Av. Lucas Nogueira Garcez, 735 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;331;SP;São Bernardo do Campo;;Rua Armando Sales de Oliveira, 120 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;332;SP;São Bernardo do Campo;Hapvida NotreLabs Ecoimagem (Ghelfond);Rua Atlântica, 121 - Jardim do Mar;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_na_base_tecnolab_mesmo_endereco;;https://www2.hapvida.com.br/unidades
+03;333;SP;São Bernardo do Campo;Hospital Cruzeiro do Sul;Rua Aurélia Salazar Jorge, 303 – Rudge Ramos;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;334;SP;São Bernardo do Campo;;Rua Bering, 71 A - Jardim do Mar;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;335;SP;São Bernardo do Campo;;Rua General Osório, 245/ 247 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Centro Clínico São Bernardo 3;https://www2.hapvida.com.br/unidades/centro-clinico-sao-bernardo-3
+03;336;SP;São Bernardo do Campo;;Rua Paulo Kruger, 68 - Centro;REVISAR_LOCALIZACAO_DO_ENDERECO;ja_existe_visivel_mesmo_endereco;;
+03;337;SP;São Caetano do Sul;;Av. Doutor Augusto de Toledo, 538 - Santa Paula;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;338;SP;São Carlos;;Rua Nove de Julho, 2075, Centro;REVISAR_REEXIBICAO_ENDERECO_DOCUMENTADO;ja_existe_visivel_mesmo_endereco;;
+03;339;SP;São José do Rio Preto;;Av. Campos Sales, 1457 - Boa Vista;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;340;SP;São José do Rio Preto;;Avenida José Munia, 7350 - Jardim Vivendas;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;341;SP;São José do Rio Preto;Centro de Diagnóstico;Rua Fritz Jacobs, 3340;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;342;SP;São José do Rio Preto;;Rua Jaci, 3216 - Redentora;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;343;SP;São José dos Campos;;Av. das Rosas, 710 - Jardim Motorama;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;344;SP;São José dos Campos;Hapvida Diagnóstico Vicentina Aranha;Avenida Nove de Julho, 331 - Jardim Apolo;INCLUSAO_CANDIDATA_ENDERECO_GUIA;incluida_ou_atualizada_oficial;Hapvida Diagnóstico Vicentina Aranha;https://www2.hapvida.com.br/unidades/hapvida-diagnostico-vicentina-aranha
+03;345;SP;São Paulo;Centro Clínico Zona Norte;Av. Nova Cantareira, 229 - Tucuruvi;REVISAR_LOCALIZACAO_DO_ENDERECO;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;346;SP;São Paulo;;Rua Paulo Lício Rizzo, 66 Osasco;REVISAR_LOCALIZACAO_DO_ENDERECO;corrigida_oficial;;https://www2.hapvida.com.br/unidades
+03;347;SP;Tambaú;;Rua Washington Luiz, 1738 - Centro;INCLUSAO_CANDIDATA_ENDERECO_GUIA;nao_confirmada_no_diretorio_oficial_sem_alteracao;;
+03;348;SP;Vargem Grande do Sul;;Praça Nossa Sra. Aparecida, 61 – Jardim Paraíso;INCLUSAO_CANDIDATA_ENDERECO_GUIA;ja_existe_visivel_mesmo_endereco;;

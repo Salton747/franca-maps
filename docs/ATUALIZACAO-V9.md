@@ -86,3 +86,19 @@ Brasil:
 - 12 em RS/PR/RJ ficam pendentes: o diretório da Hapvida não lista essas regiões, e o Centro Clínico Gaúcho só tem endereços em material de 2018.
 - 56 não aparecem no diretório oficial e ficam sem alteração.
 Nenhum vínculo por produto foi criado ou removido; as 198.028 relações continuam idênticas.
+
+## Auditoria nacional 27 UFs (16/12/2026) — dados 9.1.0
+Origem: Franca_Maps_Auditoria_Enderecos_27_UFs.zip (feita sobre a V9 antiga), comparada com a base 9.0.3. Validador: diretório oficial de unidades da Hapvida, varrido nas 204 regiões (636 unidades), com endereço e coordenadas (#lat/#lng) da página de cada unidade. Decisão de cada linha em docs/AUDITORIA-27UF-APLICACAO-2026-12-16.csv.
+
+Aplicado (IDs e as 198.028 relações de cobertura preservados; nenhum vínculo criado):
+- 39 unidades próprias incluídas. Um endereço com vários serviços virou um único marcador, com os serviços listados em servicos_no_endereco.
+- 25 registros corrigidos com endereço e/ou coordenada oficial. Entre eles: PA Cidade Nova (673 → 695), PA e Clínica Uruguai, PA Derby, PA Zona Norte (Natal), Nova Clínica Piedade (833 → 788). Nomes atualizados: Hospital e Maternidade Lins e Hospital Intermédica ABC. Município do Centro Médico Osasco corrigido.
+- Comunicados: Clínica e Diagnóstico Uberlândia oculta (atendimentos transferidos desde 23/11/2026); notas de transferência parcial na Clínica Vasco da Gama e na Hapclínica Marco. A Clínica Garibaldi (Ribeirão Preto) já não aparecia na base.
+- Arquivo 04: endereço CNES aplicado só onde o nome é exato e único (Labormed Campo Grande; Hospital Nova Reabilitação, 3 registros).
+
+Não aplicado:
+- 140 linhas não confirmadas no diretório oficial; 9 que só batem com unidades administrativas (biometria/autorização); coordenadas oficiais inválidas (Clínica Aquarela, Hapvida Diagnóstico Lomas, Clínica Teresina).
+- Uberaba: Diagnóstico e Coleta Uberaba aparecem no diretório, mas há comunicado de encerramento. Continuam ocultos.
+- Comunicados que não puderam ser lidos (Nova Clínica Joinville, Paes Leme/Londrina, Barro Preto e Raja Gabaglia/BH): sem alteração.
+- Arquivos 05 e 06 (2.458 filiais candidatas, 358 pendentes) e 48 endereços CNES de nome apenas semelhante: não publicados, conforme a própria auditoria.
+- RS, PR, RJ e redes credenciadas: sem diretório oficial atual para validar.
