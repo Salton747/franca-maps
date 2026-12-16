@@ -49,3 +49,22 @@ Design, dados e funções sem alteração. Ajustes exigidos pelo Cloudflare Page
 - O carregamento de fichas por UF e a exportação do painel passam a aceitar e gerar arquivos em partes (acima de 20 MiB).
 - _headers e robots.txt impedem a indexação por buscadores.
 O acesso dos vendedores e do painel é controlado pelo Cloudflare Access (login por e-mail), fora do código.
+
+## Correções de endereço Goiânia (16/12/2026) — dados 9.0.2
+Origem: Franca_Maps_Enderecos_A_Corrigir.csv (140 linhas) e Franca_Maps_Enderecos_Clinicas_Brasil.csv (9.538 linhas). As 9.399 linhas "MANTER_CONFERIR" coincidem com a base e não exigiram mudança. Cada item aplicado foi conferido na página oficial da Hapvida em 16/12/2026.
+
+Aplicado (rede própria, sem criar vínculo por produto):
+- PA Cora Coralina: ponto corrigido (estava a ~3,3 km).
+- Clínica Setor Bueno: ponto corrigido (~1,7 km).
+- Clínica Setor Oeste: reexibida, com endereço Rua 5, 75 e ponto oficial. O CNES informa Avenida A, 75, e a divergência foi registrada.
+- Clínica Setor Sul, Clínica C-139: pontos ajustados (< 100 m).
+- Laboratório Jardim América: categoria laboratório e ponto ajustado (~480 m).
+- Clínica Nova Suíça: nº 115 conforme o portal (o CNES informa 93, divergência registrada) e ponto ajustado.
+- Clínica C-147: endereço Rua C-139, 874. Ponto suspenso até validação no painel.
+- Novas unidades: Clínica Avenida 85, Clínica de Cardiologia Jardim América e Clínica Rio Araguaia (sem número na página oficial).
+Coordenadas substituídas ficam em coordenada_anterior_v9.
+
+Não aplicado (sem confirmação em fonte acessível):
+- Clínica Areião → Castelo Branco: comunicado de transferência não localizado. A página da Castelo Branco não tem coordenadas e informa "não faz mais parte do nosso site".
+- Hapvida Diagnóstico Goiânia × registro "NOVA COLETA GOIANIA" (CNES 8618593): identidade a confirmar para evitar duplicata.
+- Demais 125 linhas (REVISAR_*, INCLUSAO_CANDIDATA_*): continuam na fila de revisão, sem alteração.
