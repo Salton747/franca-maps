@@ -68,3 +68,21 @@ Não aplicado (sem confirmação em fonte acessível):
 - Clínica Areião → Castelo Branco: comunicado de transferência não localizado. A página da Castelo Branco não tem coordenadas e informa "não faz mais parte do nosso site".
 - Hapvida Diagnóstico Goiânia × registro "NOVA COLETA GOIANIA" (CNES 8618593): identidade a confirmar para evitar duplicata.
 - Demais 125 linhas (REVISAR_*, INCLUSAO_CANDIDATA_*): continuam na fila de revisão, sem alteração.
+
+## Revisão nacional das 123 unidades restantes (16/12/2026) — dados 9.0.3
+Fonte: diretório oficial de unidades da Hapvida (www2.hapvida.com.br/unidades), consultado região a região, e a página de cada unidade. Decisão de cada linha em docs/REVISAO-UNIDADES-2026-12-16.csv.
+
+Goiânia:
+- Clínica Areião: oculta, por transferência dos atendimentos para a Clínica Castelo Branco (comunicado oficial).
+- Clínica Castelo Branco: incluída sem marcador (a página oficial publica coordenada 0,0).
+- Nova Coleta Goiânia (CNES 8618593): consolidada como Hapvida Diagnóstico Goiânia, mesmo endereço (R. C-149, 1400), com ponto oficial. Não há outro registro nesse endereço.
+- Clínica C-147: ponto restaurado com a coordenada oficial.
+
+Brasil:
+- 14 unidades ocultas passaram a ser exibidas, com nome, endereço e coordenadas oficiais (Anápolis ×3, Rio Verde, Campo Grande, Olinda, Mossoró, Americana, Descalvado, Guariba, Jandira, Ribeirão Preto, São Carlos, São Paulo/Ermelino Matarazzo). As coordenadas oficiais ficam a no máximo 0,7 km do ponto CNES anterior. Americana, Descalvado e Ermelino Matarazzo mantêm o ponto do CNES, porque a página oficial não publica coordenada válida.
+- 1 unidade incluída: Clínica Luís Antônio (SP).
+- 26 registros ocultos eram duplicatas de unidades já exibidas e continuam ocultos, com o campo duplicado_de.
+- 9 com endereço divergente do oficial continuam ocultos, com a divergência anotada. 5 já estavam corretos.
+- 12 em RS/PR/RJ ficam pendentes: o diretório da Hapvida não lista essas regiões, e o Centro Clínico Gaúcho só tem endereços em material de 2018.
+- 56 não aparecem no diretório oficial e ficam sem alteração.
+Nenhum vínculo por produto foi criado ou removido; as 198.028 relações continuam idênticas.
