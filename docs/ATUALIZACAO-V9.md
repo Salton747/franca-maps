@@ -42,3 +42,10 @@ Os registros receberam verificacao_geografica = "sem_ponto_ambiguo" e o campo no
 Observação: o SKU HAP-DIR-SUPE-PME-75F1A-SP-AME230, citado como exemplo de pendente, tem registro ANS 508598265 no catálogo e filtra o plano normalmente. Um exemplo de SKU pendente real é HAP-DIR-ADVA-PME-D37D9-SP-CAM2A3 (Campinas), que mostra o aviso.
 
 Testes: computador 1440×900 e celular 390×844 (Goiânia + Aparecida com 104 unidades, ficha, PDFs, filtro de plano); links por SKU identificado e pendente, SKU inexistente, ANS, ANS inexistente, cidade por nome, ficha por link e ficha fora da malha; painel de geocodificação (696 pendentes). Nenhum erro de JavaScript. Os tempos de filtro e ficha são os mesmos da V8.
+
+## Adaptações para hospedagem (16/12/2026)
+Design, dados e funções sem alteração. Ajustes exigidos pelo Cloudflare Pages, que aceita no máximo 25 MiB por arquivo:
+- data/uf/SP/coberturas.json (34 MB) dividido em coberturas-1.json e coberturas-2.json. Conteúdo idêntico (74.806 relações) e manifest atualizado.
+- O carregamento de fichas por UF e a exportação do painel passam a aceitar e gerar arquivos em partes (acima de 20 MiB).
+- _headers e robots.txt impedem a indexação por buscadores.
+O acesso dos vendedores e do painel é controlado pelo Cloudflare Access (login por e-mail), fora do código.
